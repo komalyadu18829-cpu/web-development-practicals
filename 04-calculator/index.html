@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main><h1>Simple Calculator</h1>
+<label>First number <input type="number" id="a" step="any"></label>
+<label>Second number <input type="number" id="b" step="any"></label>
+<div><button onclick="calculate('+')">+</button><button onclick="calculate('-')">−</button>
+<button onclick="calculate('*')">×</button><button onclick="calculate('/')">÷</button></div>
+<p id="result" aria-live="polite">Result: —</p></main>
+<script src="script.js"></script>
+</body>
+</html>
